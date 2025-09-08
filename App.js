@@ -35,27 +35,27 @@ function FitnessCoachSite() {
   };
 
   return (
-    <div className="flex flex-col min-h-screen font-sans text-white bg-black scroll-smooth">
+    <div className="flex flex-col min-h-screen text-white bg-black scroll-smooth">
       {/* Navbar */}
-      <nav className="flex justify-between items-center px-6 md:px-8 py-4 bg-black text-white fixed top-0 w-full z-50 shadow-md">
-        <h1 className="text-xl md:text-2xl font-extrabold tracking-wide">MGC Coaching</h1>
-        <div className="hidden md:flex space-x-8 uppercase text-sm font-semibold">
-          <a href="#about" className="hover:text-gray-300 cursor-pointer">About</a>
-          <a href="#services" className="hover:text-gray-300 cursor-pointer">Services</a>
-          <a href="#testimonials" className="hover:text-gray-300 cursor-pointer">Testimonials</a>
-          <a href="#contact" className="hover:text-gray-300 cursor-pointer">Contact</a>
+      <nav className="flex justify-between items-center px-8 md:px-16 py-8 md:py-12 bg-black text-white fixed top-0 w-full z-50 shadow-md">
+        <h1 className="text-4xl md:text-8xl font-extrabold tracking-wide">MGC Coaching</h1>
+        <div className="hidden md:flex space-x-12 uppercase text-2xl md:text-4xl font-semibold">
+          <a href="#about" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">About</a>
+          <a href="#services" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">Services</a>
+          <a href="#testimonials" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">Testimonials</a>
+          <a href="#contact" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">Contact</a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section id="hero" className="relative flex flex-col items-center justify-center text-center bg-black text-white pt-32 pb-24 px-4 md:px-6">
-        <h2 className="text-4xl md:text-5xl font-extrabold mb-6">Transform Your Body & Mind</h2>
-        <p className="text-lg md:text-xl mb-8 text-gray-300 max-w-2xl">
+      <section id="hero" className="relative flex flex-col items-center justify-center text-center bg-black text-white pt-48 md:pt-64 pb-24 px-4 md:px-6">
+        <h2 className="text-6xl md:text-9xl font-extrabold mb-6">Transform Your Body & Mind</h2>
+        <p className="text-2xl md:text-3xl mb-8 text-gray-300 max-w-2xl">
           Personalized fitness coaching to help you reach your goals.
         </p>
         <button
           onClick={() => scrollToSection("contact")}
-          className="bg-white text-black px-6 md:px-8 py-3 rounded font-bold tracking-wide hover:bg-gray-200 w-full sm:w-auto transition-colors duration-200"
+          className="bg-white text-black px-10 md:px-12 py-5 rounded font-bold tracking-wide hover:bg-gray-200 w-full sm:w-auto transition-colors duration-200 text-xl md:text-3xl"
         >
           Try a Free Class
         </button>
@@ -63,28 +63,39 @@ function FitnessCoachSite() {
 
       {/* About */}
       <section id="about" className="container mx-auto py-20 md:py-32 px-4 md:px-6 text-center bg-gray-900">
-        <h3 className="text-2xl md:text-3xl font-extrabold mb-6 text-white">About Me</h3>
-        <p className="text-gray-300 max-w-3xl mx-auto text-base md:text-lg">
-          I'm Malik, a Puerto Rican guy who likes to lift things up and put them down.
-        </p>
+        <h3 className="text-4xl md:text-7xl font-extrabold mb-6 text-white">About Me</h3>
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 max-w-4xl mx-auto">
+          <div className="flex-shrink-0">
+            <img 
+              src="./images/IMG_1992.png" 
+              alt="Malik - MGC Coaching Founder" 
+              className="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full shadow-lg border-4 border-white"
+            />
+          </div>
+          <div className="flex-1">
+            <p className="text-gray-300 text-2xl md:text-4xl leading-relaxed">
+              I'm Malik, a Puerto Rican guy who likes to lift things up and put them down.
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* Services */}
       <section id="services" className="bg-black text-white py-20 md:py-32 px-4 md:px-6">
         <div className="container mx-auto text-center">
-          <h3 className="text-2xl md:text-3xl font-extrabold mb-12 text-white">Services</h3>
+          <h3 className="text-4xl md:text-7xl font-extrabold mb-12 text-white">
           <div className="grid md:grid-cols-3 gap-6 md:gap-10">
             <div className="p-6 md:p-8 bg-gray-900 rounded-lg shadow-lg hover:bg-gray-800 transition-colors duration-200">
-              <h4 className="text-lg md:text-xl font-semibold mb-3">1-on-1 Coaching</h4>
-              <p className="text-gray-400 text-sm md:text-base">Personalized workouts tailored to your goals and fitness level.</p>
+              <h4 className="text-2xl md:text-4xl font-semibold mb-3">1-on-1 Coaching</h4>
+              <p className="text-gray-400 text-lg md:text-2xl">Personalized workouts tailored to your goals and fitness level.</p>
             </div>
             <div className="p-6 md:p-8 bg-gray-900 rounded-lg shadow-lg hover:bg-gray-800 transition-colors duration-200">
-              <h4 className="text-lg md:text-xl font-semibold mb-3">Online Training</h4>
-              <p className="text-gray-400 text-sm md:text-base">Flexible virtual sessions and check-ins to keep you on track.</p>
+              <h4 className="text-2xl md:text-4xl font-semibold mb-3">Online Training</h4>
+              <p className="text-gray-400 text-lg md:text-2xl">Flexible virtual sessions and check-ins to keep you on track.</p>
             </div>
             <div className="p-6 md:p-8 bg-gray-900 rounded-lg shadow-lg hover:bg-gray-800 transition-colors duration-200">
-              <h4 className="text-lg md:text-xl font-semibold mb-3">Nutrition Guidance</h4>
-              <p className="text-gray-400 text-sm md:text-base">Meal plans and advice to fuel your training and recovery.</p>
+              <h4 className="text-2xl md:text-4xl font-semibold mb-3">Nutrition Guidance</h4>
+              <p className="text-gray-400 text-lg md:text-2xl">Meal plans and advice to fuel your training and recovery.</p>
             </div>
           </div>
         </div>
@@ -92,31 +103,31 @@ function FitnessCoachSite() {
 
       {/* Testimonials */}
       <section id="testimonials" className="container mx-auto py-20 md:py-32 px-4 md:px-6 text-center bg-gray-900">
-        <h3 className="text-2xl md:text-3xl font-extrabold mb-12 text-white">What Clients Say</h3>
+        <h3 className="text-4xl md:text-7xl font-extrabold mb-12 text-white">What Clients Say</h3>
         <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
           <blockquote className="p-4 md:p-6 bg-gray-800 rounded-lg shadow hover:bg-gray-700 transition-colors duration-200">
-            <p className="italic text-base md:text-lg">"Malik helped me lose 20 pounds and gain confidence. Highly recommend!"</p>
-            <footer className="mt-3 text-xs md:text-sm text-gray-400">— Sarah M.</footer>
+            <p className="italic text-xl md:text-2xl">"Malik helped me lose 20 pounds and gain confidence. Highly recommend!"</p>
+            <footer className="mt-3 text-base md:text-lg text-gray-400">— Sarah M.</footer>
           </blockquote>
           <blockquote className="p-4 md:p-6 bg-gray-800 rounded-lg shadow hover:bg-gray-700 transition-colors duration-200">
-            <p className="italic text-base md:text-lg">"The workouts are challenging but fun. I've never felt stronger."</p>
-            <footer className="mt-3 text-xs md:text-sm text-gray-400">— James K.</footer>
+            <p className="italic text-xl md:text-2xl">"The workouts are challenging but fun. I've never felt stronger."</p>
+            <footer className="mt-3 text-base md:text-lg text-gray-400">— James K.</footer>
           </blockquote>
           <blockquote className="p-4 md:p-6 bg-gray-800 rounded-lg shadow hover:bg-gray-700 transition-colors duration-200">
-            <p className="italic text-base md:text-lg">"Malik's coaching gave me the structure I needed to stay consistent."</p>
-            <footer className="mt-3 text-xs md:text-sm text-gray-400">— Carlos R.</footer>
+            <p className="italic text-xl md:text-2xl">"Malik's coaching gave me the structure I needed to stay consistent."</p>
+            <footer className="mt-3 text-base md:text-lg text-gray-400">— Carlos R.</footer>
           </blockquote>
           <blockquote className="p-4 md:p-6 bg-gray-800 rounded-lg shadow hover:bg-gray-700 transition-colors duration-200">
-            <p className="italic text-base md:text-lg">"Great mix of encouragement and accountability. I've hit PRs I never thought possible."</p>
-            <footer className="mt-3 text-xs md:text-sm text-gray-400">— Emma L.</footer>
+            <p className="italic text-xl md:text-2xl">"Great mix of encouragement and accountability. I've hit PRs I never thought possible."</p>
+            <footer className="mt-3 text-base md:text-lg text-gray-400">— Emma L.</footer>
           </blockquote>
           <blockquote className="p-4 md:p-6 bg-gray-800 rounded-lg shadow hover:bg-gray-700 transition-colors duration-200">
-            <p className="italic text-base md:text-lg">"Malik genuinely cares about his clients. It's more than just workouts—it's a lifestyle change."</p>
-            <footer className="mt-3 text-xs md:text-sm text-gray-400">— Daniel W.</footer>
+            <p className="italic text-xl md:text-2xl">"Malik genuinely cares about his clients. It's more than just workouts—it's a lifestyle change."</p>
+            <footer className="mt-3 text-base md:text-lg text-gray-400">— Daniel W.</footer>
           </blockquote>
           <blockquote className="p-4 md:p-6 bg-gray-800 rounded-lg shadow hover:bg-gray-700 transition-colors duration-200">
-            <p className="italic text-base md:text-lg">"I finally feel confident stepping into the gym thanks to Malik's guidance."</p>
-            <footer className="mt-3 text-xs md:text-sm text-gray-400">— Sophia T.</footer>
+            <p className="italic text-xl md:text-2xl">"I finally feel confident stepping into the gym thanks to Malik's guidance."</p>
+            <footer className="mt-3 text-base md:text-lg text-gray-400">— Sophia T.</footer>
           </blockquote>
         </div>
       </section>
@@ -124,7 +135,7 @@ function FitnessCoachSite() {
       {/* Contact */}
       <section id="contact" className="bg-black text-white py-20 md:py-32 px-4 md:px-6">
         <div className="container mx-auto max-w-md text-center">
-          <h3 className="text-2xl md:text-3xl font-extrabold mb-6 text-white">Let's Chat</h3>
+          <h3 className="text-4xl md:text-7xl font-extrabold mb-6 text-white">Let's Chat</h3>
           <form className="space-y-4 md:space-y-5" onSubmit={handleSubmit}>
             <input 
               type="text" 
@@ -133,7 +144,7 @@ function FitnessCoachSite() {
               value={formData.name}
               onChange={handleInputChange}
               required
-              className="w-full bg-gray-900 border border-gray-700 rounded p-3 text-gray-200 placeholder-gray-400 text-sm md:text-base focus:outline-none focus:border-white transition-colors duration-200" 
+              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
             />
             <input 
               type="email" 
@@ -142,7 +153,7 @@ function FitnessCoachSite() {
               value={formData.email}
               onChange={handleInputChange}
               required
-              className="w-full bg-gray-900 border border-gray-700 rounded p-3 text-gray-200 placeholder-gray-400 text-sm md:text-base focus:outline-none focus:border-white transition-colors duration-200" 
+              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
             />
             <input 
               type="tel" 
@@ -150,7 +161,7 @@ function FitnessCoachSite() {
               placeholder="Phone" 
               value={formData.phone}
               onChange={handleInputChange}
-              className="w-full bg-gray-900 border border-gray-700 rounded p-3 text-gray-200 placeholder-gray-400 text-sm md:text-base focus:outline-none focus:border-white transition-colors duration-200" 
+              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
             />
             <textarea 
               name="message"
@@ -159,11 +170,11 @@ function FitnessCoachSite() {
               onChange={handleInputChange}
               required
               rows="4"
-              className="w-full bg-gray-900 border border-gray-700 rounded p-3 text-gray-200 placeholder-gray-400 text-sm md:text-base focus:outline-none focus:border-white transition-colors duration-200 resize-vertical"
+              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200 resize-vertical"
             ></textarea>
             <button 
               type="submit" 
-              className="w-full bg-white text-black px-6 py-3 rounded font-bold tracking-wide hover:bg-gray-200 transition-colors duration-200"
+              className="w-full bg-white text-black px-10 py-6 rounded font-bold tracking-wide hover:bg-gray-200 transition-colors duration-200 text-xl md:text-3xl"
             >
               Send Message
             </button>
@@ -172,7 +183,7 @@ function FitnessCoachSite() {
       </section>
 
       {/* Footer */}
-      <footer className="p-4 md:p-6 bg-black text-center text-gray-400 text-xs md:text-sm">
+      <footer className="p-4 md:p-6 bg-black text-center text-gray-400 text-base md:text-xl">
         © {new Date().getFullYear()} MGC Coaching. All rights reserved.
       </footer>
     </div>
