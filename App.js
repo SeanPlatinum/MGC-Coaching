@@ -18,10 +18,8 @@ function FitnessCoachSite() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // For now, just log the form data
     console.log('Form submitted:', formData);
     alert('Thank you for your message! Malik will get back to you soon.');
-    // Reset form
     setFormData({
       name: '',
       email: '',
@@ -37,9 +35,9 @@ function FitnessCoachSite() {
   return (
     <div className="flex flex-col min-h-screen text-white bg-black scroll-smooth">
       {/* Navbar */}
-      <nav className="flex justify-between items-center px-8 md:px-16 py-8 md:py-12 bg-black text-white fixed top-0 w-full z-50 shadow-md">
-        <h1 className="text-4xl md:text-8xl font-extrabold tracking-wide">MGC Coaching</h1>
-        <div className="hidden md:flex space-x-12 uppercase text-2xl md:text-4xl font-semibold">
+      <nav className="flex justify-between items-center px-6 md:px-12 py-6 md:py-8 bg-black text-white fixed top-0 w-full z-50 shadow-md">
+        <h1 className="text-3xl md:text-6xl font-extrabold tracking-wide">MGC Coaching</h1>
+        <div className="hidden md:flex space-x-8 uppercase text-xl md:text-3xl font-semibold">
           <a href="#about" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">About</a>
           <a href="#services" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">Services</a>
           <a href="#testimonials" className="hover:text-gray-300 cursor-pointer transition-colors duration-200">Testimonials</a>
@@ -48,7 +46,7 @@ function FitnessCoachSite() {
       </nav>
 
       {/* Hero */}
-      <section id="hero" className="relative flex flex-col items-center justify-center text-center bg-black text-white pt-48 md:pt-64 pb-24 px-4 md:px-6">
+      <section id="hero" className="relative flex flex-col items-center justify-center text-center bg-black text-white pt-40 md:pt-48 pb-24 px-4 md:px-6">
         <h2 className="text-6xl md:text-9xl font-extrabold mb-6">Transform Your Body & Mind</h2>
         <p className="text-2xl md:text-3xl mb-8 text-gray-300 max-w-2xl">
           Personalized fitness coaching to help you reach your goals.
@@ -83,7 +81,7 @@ function FitnessCoachSite() {
       {/* Services */}
       <section id="services" className="bg-black text-white py-20 md:py-32 px-4 md:px-6">
         <div className="container mx-auto text-center">
-          <h3 className="text-4xl md:text-7xl font-extrabold mb-12 text-white">
+          <h3 className="text-4xl md:text-7xl font-extrabold mb-12 text-white">Services</h3>
           <div className="grid md:grid-cols-3 gap-6 md:gap-10">
             <div className="p-6 md:p-8 bg-gray-900 rounded-lg shadow-lg hover:bg-gray-800 transition-colors duration-200">
               <h4 className="text-2xl md:text-4xl font-semibold mb-3">1-on-1 Coaching</h4>
@@ -135,7 +133,7 @@ function FitnessCoachSite() {
       {/* Contact */}
       <section id="contact" className="bg-black text-white py-20 md:py-32 px-4 md:px-6">
         <div className="container mx-auto max-w-md text-center">
-          <h3 className="text-4xl md:text-7xl font-extrabold mb-6 text-white">Let's Chat</h3>
+          <h3 className="text-3xl md:text-5xl font-extrabold mb-6 text-white">Let's Chat</h3>
           <form className="space-y-4 md:space-y-5" onSubmit={handleSubmit}>
             <input 
               type="text" 
@@ -144,7 +142,7 @@ function FitnessCoachSite() {
               value={formData.name}
               onChange={handleInputChange}
               required
-              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
+              className="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200" 
             />
             <input 
               type="email" 
@@ -153,7 +151,7 @@ function FitnessCoachSite() {
               value={formData.email}
               onChange={handleInputChange}
               required
-              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
+              className="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200" 
             />
             <input 
               type="tel" 
@@ -161,7 +159,7 @@ function FitnessCoachSite() {
               placeholder="Phone" 
               value={formData.phone}
               onChange={handleInputChange}
-              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
+              className="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200" 
             />
             <textarea 
               name="message"
@@ -170,11 +168,11 @@ function FitnessCoachSite() {
               onChange={handleInputChange}
               required
               rows="4"
-              className="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200 resize-vertical"
+              className="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200 resize-vertical"
             ></textarea>
             <button 
               type="submit" 
-              className="w-full bg-white text-black px-10 py-6 rounded font-bold tracking-wide hover:bg-gray-200 transition-colors duration-200 text-xl md:text-3xl"
+              className="w-full bg-white text-black px-8 py-4 rounded font-bold tracking-wide hover:bg-gray-200 transition-colors duration-200 text-lg md:text-2xl"
             >
               Send Message
             </button>

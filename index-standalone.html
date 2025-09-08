@@ -33,9 +33,9 @@
 <body class="flex flex-col min-h-screen text-white bg-black">
     
     <!-- Navbar -->
-    <nav class="flex justify-between items-center px-8 md:px-16 py-8 md:py-12 bg-black text-white fixed top-0 w-full z-50 shadow-md">
-        <h1 class="text-4xl md:text-8xl font-extrabold tracking-wide">MGC Coaching</h1>
-        <div class="hidden md:flex space-x-12 uppercase text-2xl md:text-4xl font-semibold">
+    <nav class="flex justify-between items-center px-6 md:px-12 py-6 md:py-8 bg-black text-white fixed top-0 w-full z-50 shadow-md">
+        <h1 class="text-3xl md:text-6xl font-extrabold tracking-wide">MGC Coaching</h1>
+        <div class="hidden md:flex space-x-8 uppercase text-xl md:text-3xl font-semibold">
             <a href="#about" class="hover:text-gray-300 cursor-pointer transition-colors duration-200">About</a>
             <a href="#services" class="hover:text-gray-300 cursor-pointer transition-colors duration-200">Services</a>
             <a href="#testimonials" class="hover:text-gray-300 cursor-pointer transition-colors duration-200">Testimonials</a>
@@ -44,7 +44,7 @@
     </nav>
 
     <!-- Hero -->
-    <section id="hero" class="relative flex flex-col items-center justify-center text-center bg-black text-white pt-48 md:pt-64 pb-24 px-4 md:px-6">
+    <section id="hero" class="relative flex flex-col items-center justify-center text-center bg-black text-white pt-40 md:pt-48 pb-24 px-4 md:px-6">
         <h2 class="text-6xl md:text-9xl font-extrabold mb-6">Transform Your Body & Mind</h2>
         <p class="text-2xl md:text-3xl mb-8 text-gray-300 max-w-2xl">
             Personalized fitness coaching to help you reach your goals.
@@ -131,38 +131,38 @@
     <!-- Contact -->
     <section id="contact" class="bg-black text-white py-20 md:py-32 px-4 md:px-6">
         <div class="container mx-auto max-w-md text-center">
-            <h3 class="text-4xl md:text-7xl font-extrabold mb-6 text-white">Let's Chat</h3>
+            <h3 class="text-3xl md:text-5xl font-extrabold mb-6 text-white">Let's Chat</h3>
             <form class="space-y-4 md:space-y-5" onsubmit="handleFormSubmit(event)">
                 <input 
                     type="text" 
                     name="name"
                     placeholder="Name" 
                     required
-                    class="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
+                    class="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200" 
                 />
                 <input 
                     type="email" 
                     name="email"
                     placeholder="Email" 
                     required
-                    class="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
+                    class="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200" 
                 />
                 <input 
                     type="tel" 
                     name="phone"
                     placeholder="Phone" 
-                    class="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200" 
+                    class="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200" 
                 />
                 <textarea 
                     name="message"
                     placeholder="Message" 
                     required
                     rows="4"
-                    class="w-full bg-gray-900 border border-gray-700 rounded p-6 text-gray-200 placeholder-gray-400 text-lg md:text-2xl focus:outline-none focus:border-white transition-colors duration-200 resize-vertical"
+                    class="w-full bg-gray-900 border border-gray-700 rounded p-4 text-gray-200 placeholder-gray-400 text-base md:text-xl focus:outline-none focus:border-white transition-colors duration-200 resize-vertical"
                 ></textarea>
                 <button 
                     type="submit" 
-                    class="w-full bg-white text-black px-10 py-6 rounded font-bold tracking-wide hover:bg-gray-200 transition-colors duration-200 text-xl md:text-3xl"
+                    class="w-full bg-white text-black px-8 py-4 rounded font-bold tracking-wide hover:bg-gray-200 transition-colors duration-200 text-lg md:text-2xl"
                 >
                     Send Message
                 </button>
